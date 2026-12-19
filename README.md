@@ -9,6 +9,11 @@ Projeto de portfólio: a empresa ("Distribuidora Exemplo") e todas as vendas sã
 
 ![Painel](prints/painel.png)
 
+## Proposta e documentação
+
+- [Slide de proposta (PDF)](propostas/slide-proposta.pdf): resumo de uma página para apresentar ao cliente.
+- [Documento "como funciona" (PDF)](propostas/documento-como-funciona.pdf): explicação detalhada do que o projeto faz, como funciona e o que o cliente precisa fornecer.
+
 ## O que ele faz
 
 **1. Limpa a planilha.** Planilhas de verdade chegam bagunçadas, e a de exemplo foi gerada assim de propósito:
