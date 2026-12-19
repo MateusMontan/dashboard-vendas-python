@@ -28,7 +28,7 @@ Tudo o que foi corrigido ou descartado é contado e aparece no painel. As linhas
 
 **3. Gera as saídas:**
 
-- `docs/index.html`: dashboard com cartões de indicadores e gráficos interativos (Plotly), com valores ao passar o mouse e tabela do faturamento mensal. Funciona no celular.
+- `docs/index.html`: dashboard com o faturamento em destaque (com mini gráfico mensal), variação do último mês com seta e sinal, e gráficos interativos (Plotly) cujos títulos dizem o achado, calculado dos dados: mês de pico com linha de média, líder por categoria e por estado, e curva ABC com a linha de % acumulado. Tem tabela do faturamento mensal e, no celular, os cartões ficam em duas colunas e a tabela de vendedores vira uma lista, sem rolagem lateral.
 - `saida/resumo.xlsx`: abas Resumo, Mensal (com gráfico nativo do Excel), Produtos (ABC), Vendedores, Estados, Linhas descartadas e Dados limpos. Tem formato de moeda e percentual, filtros e cabeçalho fixo.
 
 | Celular | Qualidade dos dados |
@@ -62,7 +62,7 @@ A planilha precisa ter as colunas: Data, Pedido, Cliente, Vendedor, UF, Categori
 pytest
 ```
 
-São 25 testes: conversões de data e moeda, correções e descartes (com a linha original), cálculo dos indicadores, curva ABC e geração completa do HTML e do Excel.
+São 34 testes: títulos e destaques do painel (inclusive com um único mês), conversões de data e moeda, correções e descartes (com a linha original), cálculo dos indicadores, curva ABC e geração completa do HTML e do Excel.
 
 ## Estrutura
 
